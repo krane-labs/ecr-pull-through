@@ -8,7 +8,7 @@ help:
 
 # build: build the mutation-webhook binary
 build:
-	go build -o bin/mutation-webhook cmd/*.go
+	go build -o bin/mutation-webhook ./cmd
 
 # run: run the mutation-webhook binary
 run:
