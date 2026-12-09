@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: pull-through-webhook
-          image: ghcr.io/maxtacu/ecr-pull-through:master
+          image: kranelabs/ecr-pull-through:master
           imagePullPolicy: Always
           ports:
             - containerPort: 8443

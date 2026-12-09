@@ -20,4 +20,4 @@ kind-create:
 
 # docker-build: build the docker image
 docker-build:
-	docker build --platform linux/amd64 -t ghcr.io/maxtacu/ecr-pull-through:$(COMMIT_SHA) .
+	docker build --platform linux/amd64 -t kranelabs/ecr-pull-through:$(COMMIT_SHA) .
